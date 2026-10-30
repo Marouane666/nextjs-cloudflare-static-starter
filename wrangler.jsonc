@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Change this to your project name. It must match the Worker name in Cloudflare.
+  "name": "nextjs-cloudflare-static-starter",
+  "compatibility_date": "2026-10-19",
+  // Having this file (with "assets") stops Wrangler from auto-detecting Next.js
+  // and trying to set up OpenNext, which fails for static exports.
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  // Gives you a free *.workers.dev URL. Once your own domain is connected,
+  // set this to false so the site only lives at one address.
+  "workers_dev": true
+}

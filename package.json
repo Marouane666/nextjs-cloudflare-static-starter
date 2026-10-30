@@ -1,0 +1,26 @@
+{
+  "name": "nextjs-cloudflare-static-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Next.js static export starter for Cloudflare Workers. Free hosting, no OpenNext needed.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "next build && wrangler dev",
+    "deploy": "next build && wrangler deploy"
+  },
+  "dependencies": {
+    "next": "16.4.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "wrangler": "4.156.0"
+  },
+  "engines": { "node": ">=20" }
+}
