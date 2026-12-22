@@ -1,3 +1,8 @@
+> Full write-up with the build error I hit and how I fixed it:
+> https://devtoolpick.com/guides/deploy-nextjs-cloudflare-free/
+>
+> What it costs to run (measured): https://devtoolpick.com/guides/cloudflare-workers-pricing/
+
 # Next.js static starter for Cloudflare Workers
 
 A minimal Next.js (App Router + TypeScript) site that builds to static files and deploys to **Cloudflare Workers for free**, with no OpenNext adapter and no server.
